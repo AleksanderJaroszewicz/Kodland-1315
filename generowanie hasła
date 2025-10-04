@@ -1,0 +1,10 @@
+import random
+marks = "+-/*!&$#?=@<>abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+podaj_dlugosc = int(input("podaj długosc hasła: "))
+
+password = ""
+
+for i in range(podaj_dlugosc):
+    password += random.choice(marks)
+
+print(password)
