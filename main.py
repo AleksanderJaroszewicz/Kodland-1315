@@ -1,3 +1,4 @@
+
 meme_dict = {
             "CRINGE": "Coś wyjątkowo dziwnego lub żenującego",
             "LOL": "Częsta reakcja na coś zabawnego",
